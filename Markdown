@@ -1,0 +1,26 @@
+# Hi, I'm Gautam 👋
+
+## About Me
+- AI Content Evaluator
+- Prompt Engineering Enthusiast
+- Interested in AI, Automation, and Generative Media
+- Based in India
+
+## Skills
+- Prompt Engineering
+- AI Content Evaluation
+- Data Annotation
+- QA Testing
+- Python (Learning)
+
+## Tools
+- ChatGPT
+- Gemini
+- Veo
+- Midjourney
+- GitHub
+
+## Current Goals
+- Building AI-related projects
+- Learning automation
+- Contributing to open-source projects
